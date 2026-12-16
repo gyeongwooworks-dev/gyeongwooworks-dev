@@ -3,7 +3,7 @@
 **Turning healthcare data into models and services people can use**
 
 <a href="https://www.linkedin.com/in/gyeongwoo-lee-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:gyeongwoo.works@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 I used to spend my days in a GLP toxicology lab 🧪, running safety studies as a Study Director and checking other people's data as QA.
 Somewhere along the way I realised the part I loved most was the **data** 📊, so now I build clinical data pipelines, ML models and LLM services for healthcare.
