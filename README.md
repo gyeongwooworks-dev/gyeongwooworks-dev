@@ -86,6 +86,9 @@ Same instinct, new tools: *if you can't trace it, you can't trust it.*
   <a href="https://github.com/gyeongwooworks-dev/pharma-roi-dashboard">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=gyeongwooworks-dev&repo=pharma-roi-dashboard&hide_border=true&theme=transparent&title_color=2A9D8F&icon_color=2A9D8F" />
   </a>
+  <a href="https://github.com/gyeongwooworks-dev/fertility-success-prediction">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gyeongwooworks-dev&repo=fertility-success-prediction&hide_border=true&theme=transparent&title_color=2A9D8F&icon_color=2A9D8F" />
+  </a>
   <!-- Add the sepsis repo once it's public:
   <a href="https://github.com/gyeongwooworks-dev/REPO_NAME">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=gyeongwooworks-dev&repo=REPO_NAME&hide_border=true&theme=transparent&title_color=2A9D8F&icon_color=2A9D8F" />
